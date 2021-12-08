@@ -42,5 +42,4 @@ ex)
             await Page(bot=client,message=message,content=["hi","lol"],embeds=[discord.Embed(title="wow")],timeout=30).send()
     client.run("TOKEN")
 And it's done!
-Simple!
 
