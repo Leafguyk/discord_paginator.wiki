@@ -19,11 +19,13 @@ ex)
 
 
     import discord
+    from discord_slash import SlashCommand
     from discord_paginator import Page
     from discord.ext import commands
     intents = discord.Intents.default()
     intents.members = True
     client= commands.Bot("!", intents=intents)
+    slash = SlashCommand(client, sync_commands=True)
     
     
     @client.event
@@ -37,7 +39,7 @@ ex)
     @client.event
     async def on_message(message):
         if message.content=="paginator":
-            await Page(bot=client,message=message,content=["hi","lol"],embeds=[discord.Embed(title="wow")],timeout=5).send()
+            await Page(bot=client,message=message,content=["hi","lol"],embeds=[discord.Embed(title="wow")],timeout=30).send()
     client.run("TOKEN")
 And it's done!
 
