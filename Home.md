@@ -39,7 +39,7 @@ ex)
     @client.event
     async def on_message(message):
         if message.content=="paginator":
-            await Page(bot=client,message=message,content=["hi","lol"],embeds=[discord.Embed(title="wow")],timeout=30).send()
+            await Page(bot=client,sendable=message,content=["hi","lol"],embeds=[discord.Embed(title="wow")],timeout=30).send()
     client.run("TOKEN")
 And it's done!
 
