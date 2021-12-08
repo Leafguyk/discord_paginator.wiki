@@ -43,3 +43,8 @@ ex)
     client.run("TOKEN")
 And it's done!
 
+### Help
+If you still need help, join discord server for support!
+
+https://discord.gg/E6uHCgXh54
+
