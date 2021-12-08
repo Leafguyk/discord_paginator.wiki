@@ -2,13 +2,22 @@ Welcome to discord-paginator!
 
 ### Quick Start
 install this module!
+
+
     pip install -U discord-paginator
+
 
 ### How to create Paginator
 first, you have to put
+
+
     from discord_paginator import Page
+
+
 Second, write your code!
 ex)
+
+
     import discord
     from discord_paginator import Page
     from discord.ext import commands
